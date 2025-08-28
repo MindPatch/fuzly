@@ -1,0 +1,16 @@
+{
+    "name": "devsecops/phan-demo",
+    "description": "Simple PHP project with intentional bugs for Phan static analysis demonstration",
+    "type": "project",
+    "require": {
+        "php": ">=7.4"
+    },
+    "require-dev": {
+        "phan/phan": "^5.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "DevSecOps\\": "src/"
+        }
+    }
+}
